@@ -24,8 +24,8 @@ public class App {
 		server.setExecutor(Executors.newFixedThreadPool(3));
 		server.start();
 
-		System.out.println("Server running at http://localhost:8080/fetch");
 		System.out.println("Server running at http://localhost:8080/batch_insert");
+		System.out.println("Server running at http://localhost:8080/fetch");
 
 	}
 }
